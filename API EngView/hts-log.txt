@@ -1,0 +1,18 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 27 Mar 2026 09:09:01 at https://downloads.engview.com/online_help/2024/automation_api/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://downloads.engview.com/online_help/2024/automation_api/ -O1 "C:\Users\ffacco\OneDrive - Serviform Srl\Desktop\API EngView\engview-doc\html_clean\API EngView" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+09:09:25	Error: 	"Forbidden" (403) at link https://downloads.engview.com/online_help/2024/automation_api/search/ (from https://downloads.engview.com/online_help/2024/automation_api/)
+09:09:35	Error: 	"Not Found" (404) at link https://downloads.engview.com/online_help/2024/tab_a.png (from https://downloads.engview.com/online_help/2024/automation_api/doxygen.css)
+09:09:35	Error: 	"Not Found" (404) at link https://downloads.engview.com/online_help/2024/automation_api/mag.svg (from https://downloads.engview.com/online_help/2024/automation_api/doxygen.css)
+09:09:35	Error: 	"Not Found" (404) at link https://downloads.engview.com/online_help/2024/automation_api/mag_sel.svg (from https://downloads.engview.com/online_help/2024/automation_api/doxygen.css)
+09:09:35	Error: 	"Not Found" (404) at link https://downloads.engview.com/online_help/2024/tab_ad.png (from https://downloads.engview.com/online_help/2024/automation_api/doxygen.css)
+09:09:35	Error: 	"Not Found" (404) at link https://downloads.engview.com/online_help/2024/automation_api/mag_d.svg (from https://downloads.engview.com/online_help/2024/automation_api/doxygen.css)
+09:09:35	Error: 	"Not Found" (404) at link https://downloads.engview.com/online_help/2024/automation_api/mag_seld.svg (from https://downloads.engview.com/online_help/2024/automation_api/doxygen.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 33 seconds : 420 links scanned, 412 files written (4497027 bytes overall) [4608809 bytes received at 21637 bytes/sec], 1.0 requests per connection
+(7 errors, 0 warnings, 0 messages)
